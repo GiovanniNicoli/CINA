@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz di Ripasso Generale: Cina</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #0055a5;
+        }
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+            background-color: #ddd;
+            padding: 10px;
+            border-radius: 5px;
+            flex-wrap: wrap;
+        }
+        .tab-button {
+            background-color: inherit;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            padding: 10px 20px;
+            transition: 0.3s;
+            font-size: 16px;
+            font-weight: bold;
+            margin: 5px;
+            border-radius: 5px;
+        }
+        .tab-button:hover {
+            background-color: #ccc;
+        }
+        .tab-button.active {
+            background-color: #0055a5;
+            color: white;
+        }
+        .tab-content {
+            display: none;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .question-block {
+            margin-bottom: 25px;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            border-left: 5px solid #ccc;
+        }
+        .q-text {
+            font-weight: bold;
+            margin-top: 0;
+        }
+        .options label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+        .explanation {
+            display: none;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #eef9ee;
+            border-left: 4px solid #28a745;
+            font-size: 0.95em;
+        }
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #0055a5;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .submit-btn:hover {
+            background-color: #003d7a;
+        }
+        .result-display {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 20px;
+            color: #0055a5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Quiz di Ripasso Generale: Cina</h1>
+
+    <div class="tabs">
+        <button class="tab-button active" onclick="openTab(event, 'territorio')">Territorio e Clima</button>
+        <button class="tab-button" onclick="openTab(event, 'storia')">Storia</button>
+        <button class="tab-button" onclick="openTab(event, 'popolazione')">Popolazione e Città</button>
+        <button class="tab-button" onclick="openTab(event, 'economia')">Economia</button>
+    </div>
+
+    <div id="territorio" class="tab-content" style="display: block;">
+        <h2>Territorio e Clima</h2>
+        
+        <div class="question-block" data-correct="B">
+            <p class="q-text">1. Quale contrasto geografico principale caratterizza il territorio cinese?</p>
+            <div class="options">
+                <label><input type="radio" name="t1" value="A"> Un nord tropicale e un sud ricoperto di ghiacci</label>
+                <label><input type="radio" name="t1" value="B"> Un interno arido e montuoso e una costa orientale fertile e popolata</label>
+                <label><input type="radio" name="t1" value="C"> Un ovest pianeggiante e un est prevalentemente desertico</label>
+                <label><input type="radio" name="t1" value="D"> L'assenza totale di rilievi montuosi</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> La Cina presenta una forte dicotomia tra la parte interna, inospitale e montuosa, e la fascia costiera, fertile e ad alta densità abitativa.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">2. Come possono essere descritti i confini naturali della Cina?</p>
+            <div class="options">
+                <label><input type="radio" name="t2" value="A"> Come una fortezza naturale protetta da montagne, deserti, altopiani e mari</label>
+                <label><input type="radio" name="t2" value="B"> Come confini aperti e privi di ostacoli naturali</label>
+                <label><input type="radio" name="t2" value="C"> Costituiti esclusivamente da grandi fiumi</label>
+                <label><input type="radio" name="t2" value="D"> Interamente tracciati dall'uomo senza barriere fisiche</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Il territorio è descritto come una fortezza le cui frontiere sono difficili da attraversare per via di ambienti fisici estremi.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">3. Quale grande ambiente naturale si trova al confine tra Cina e Mongolia?</p>
+            <div class="options">
+                <label><input type="radio" name="t3" value="A"> La Foresta Amazzonica</label>
+                <label><input type="radio" name="t3" value="B"> La catena dell'Himalaya</label>
+                <label><input type="radio" name="t3" value="C"> Il Deserto di Gobi</label>
+                <label><input type="radio" name="t3" value="D"> La Pianura Cinese Settentrionale</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> A nord, al confine con la Mongolia, si estende il grande deserto di Gobi.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">4. Quale importante catena montuosa chiude a sud l'Altopiano del Tibet?</p>
+            <div class="options">
+                <label><input type="radio" name="t4" value="A"> Le Alpi</label>
+                <label><input type="radio" name="t4" value="B"> Gli Urali</label>
+                <label><input type="radio" name="t4" value="C"> L'Himalaya</label>
+                <label><input type="radio" name="t4" value="D"> Il Caucaso</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> L'Altopiano del Tibet è delimitato a sud dall'imponente catena himalayana, dove si trova l'Everest.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">5. Quale area geografica rappresenta il centro storico e agricolo più importante della nazione?</p>
+            <div class="options">
+                <label><input type="radio" name="t5" value="A"> La Pianura Cinese Settentrionale</label>
+                <label><input type="radio" name="t5" value="B"> Il Deserto del Taklimakan</label>
+                <label><input type="radio" name="t5" value="C"> La Manciuria del nord-ovest</label>
+                <label><input type="radio" name="t5" value="D"> Le vette del Karakorum</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> La Pianura Cinese Settentrionale, formata dai bacini dei grandi fiumi, è il vero cuore abitato e produttivo del Paese.</div>
+        </div>
+
+        <div class="question-block" data-correct="D">
+            <p class="q-text">6. Quali sono i due fiumi più importanti che attraversano la Cina?</p>
+            <div class="options">
+                <label><input type="radio" name="t6" value="A"> Nilo e Rio delle Amazzoni</label>
+                <label><input type="radio" name="t6" value="B"> Gange e Indo</label>
+                <label><input type="radio" name="t6" value="C"> Tigri ed Eufrate</label>
+                <label><input type="radio" name="t6" value="D"> Fiume Giallo e Fiume Azzurro</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: D.</strong> Il Fiume Giallo e il Fiume Azzurro sono i corsi d'acqua principali, fondamentali per la formazione delle pianure alluvionali.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">7. Da cosa è causato il colore del "Fiume Giallo"?</p>
+            <div class="options">
+                <label><input type="radio" name="t7" value="A"> Da un particolare tipo di vegetazione acquatica</label>
+                <label><input type="radio" name="t7" value="B"> Dai moltissimi detriti terrosi in sospensione che trasporta</label>
+                <label><input type="radio" name="t7" value="C"> Dagli scarichi delle industrie chimiche</label>
+                <label><input type="radio" name="t7" value="D"> Dal riflesso del sole tipico della regione</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> Le sue acque sono rese torbide e assumono quel colore a causa dell'enorme quantità di detriti raccolti lungo il percorso.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">8. Qual è il clima predominante in tutta la parte orientale della Cina?</p>
+            <div class="options">
+                <label><input type="radio" name="t8" value="A"> Clima monsonico, con estati calde e piovose</label>
+                <label><input type="radio" name="t8" value="B"> Clima glaciale per tutto l'anno</label>
+                <label><input type="radio" name="t8" value="C"> Clima desertico assoluto</label>
+                <label><input type="radio" name="t8" value="D"> Clima equatoriale umido</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> La Cina orientale è caratterizzata dal clima monsonico, che porta piogge abbondanti durante la stagione estiva.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">9. Quale fattore determina il clima arido continentale nel nord-ovest della Cina?</p>
+            <div class="options">
+                <label><input type="radio" name="t9" value="A"> La presenza di troppe foreste</label>
+                <label><input type="radio" name="t9" value="B"> I venti caldi provenienti dall'Equatore</label>
+                <label><input type="radio" name="t9" value="C"> L'estrema lontananza dal mare</label>
+                <label><input type="radio" name="t9" value="D"> L'alta concentrazione di ghiacciai</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Il clima è arido e presenta forti escursioni termiche proprio per la grande distanza dalle masse d'acqua oceaniche.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">10. Verso quale area geografica sfociano i principali fiumi cinesi (Azzurro, Giallo e delle Perle)?</p>
+            <div class="options">
+                <label><input type="radio" name="t10" value="A"> A ovest, verso l'Europa</label>
+                <label><input type="radio" name="t10" value="B"> A est e sud-est, nei mari dell'Oceano Pacifico</label>
+                <label><input type="radio" name="t10" value="C"> A nord, verso la Russia</label>
+                <label><input type="radio" name="t10" value="D"> Si prosciugano tutti nel deserto</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> Tutti i maggiori fiumi nascono a ovest (come in Tibet) e sfociano a est/sud-est nei mari orientali e meridionali.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">11. Cosa indica il termine "Ottomila" citato nel testo?</p>
+            <div class="options">
+                <label><input type="radio" name="t11" value="A"> Le montagne che superano gli 8000 metri di altitudine, di cui molte si trovano in Cina</label>
+                <label><input type="radio" name="t11" value="B"> Il numero di laghi presenti nell'Altopiano del Tibet</label>
+                <label><input type="radio" name="t11" value="C"> La lunghezza esatta in chilometri del Fiume Azzurro</label>
+                <label><input type="radio" name="t11" value="D"> L'estensione dei principali deserti cinesi</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Gli "Ottomila" sono le 14 vette mondiali che superano gli 8000 metri, 9 delle quali si trovano in parte su territorio cinese.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">12. Per quale motivo il deserto del Taklimakan è soprannominato "Mare della Morte"?</p>
+            <div class="options">
+                <label><input type="radio" name="t12" value="A"> A causa delle frequenti inondazioni improvvise</label>
+                <label><input type="radio" name="t12" value="B"> A causa delle escursioni termiche estreme tra il giorno e la notte</label>
+                <label><input type="radio" name="t12" value="C"> Perché un tempo era un mare che si è prosciugato improvvisamente</label>
+                <label><input type="radio" name="t12" value="D"> Perché è abitato da animali molto velenosi</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> L'appellativo deriva dalle condizioni climatiche proibitive, con temperature che variano da -20 °C a +25 °C nello stesso giorno.</div>
+        </div>
+
+        <button class="submit-btn" onclick="checkAnswers('territorio')">Invia Risposte</button>
+        <div class="result-display"></div>
+    </div>
+
+    <div id="storia" class="tab-content">
+        <h2>Storia</h2>
+        
+        <div class="question-block" data-correct="C">
+            <p class="q-text">1. Quale forma di governo ha caratterizzato la storia cinese per la maggior parte degli ultimi 2000 anni?</p>
+            <div class="options">
+                <label><input type="radio" name="s1" value="A"> Una federazione di piccole repubbliche</label>
+                <label><input type="radio" name="s1" value="B"> Una democrazia parlamentare</label>
+                <label><input type="radio" name="s1" value="C"> Un Impero unitario e assoluto</label>
+                <label><input type="radio" name="s1" value="D"> Un insieme di regni nomadi indipendenti</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Dal 221 a.C. fino al 1912, la Cina è rimasta quasi ininterrottamente un Impero governato da dinastie.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">2. Qual era la funzione della Grande Muraglia?</p>
+            <div class="options">
+                <label><input type="radio" name="s2" value="A"> Delimitare i terreni agricoli interni</label>
+                <label><input type="radio" name="s2" value="B"> Ostacolare le invasioni delle popolazioni nomadi provenienti da nord</label>
+                <label><input type="radio" name="s2" value="C"> Servire da via di comunicazione esclusiva per i mercanti europei</label>
+                <label><input type="radio" name="s2" value="D"> Bloccare l'espansione dei giapponesi via mare</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> La Muraglia serviva per difendere i ricchi confini settentrionali dalle scorrerie di popoli guerrieri.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">3. Chi gestiva materialmente l'amministrazione del vastissimo Impero cinese?</p>
+            <div class="options">
+                <label><input type="radio" name="s3" value="A"> I funzionari imperiali, noti come mandarini</label>
+                <label><input type="radio" name="s3" value="B"> Esclusivamente i capi militari locali</label>
+                <label><input type="radio" name="s3" value="C"> I monaci buddisti</label>
+                <label><input type="radio" name="s3" value="D"> I governanti stranieri europei</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> La burocrazia dei mandarini fu fondamentale per mantenere l'unità e amministrare l'immenso territorio.</div>
+        </div>
+
+        <div class="question-block" data-correct="D">
+            <p class="q-text">4. Quale insieme di principi ha fornito la base culturale all'Impero Cinese promuovendo il rispetto delle gerarchie?</p>
+            <div class="options">
+                <label><input type="radio" name="s4" value="A"> Il Cristianesimo</label>
+                <label><input type="radio" name="s4" value="B"> L'Illuminismo europeo</label>
+                <label><input type="radio" name="s4" value="C"> L'Islam</label>
+                <label><input type="radio" name="s4" value="D"> Il Confucianesimo</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: D.</strong> Introdotto da Confucio, promuoveva il culto degli antenati e il rigoroso rispetto delle gerarchie e dei superiori.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">5. Nel XIII secolo l'Impero cinese subì una grande conquista. Da parte di chi?</p>
+            <div class="options">
+                <label><input type="radio" name="s5" value="A"> Degli Arabi</label>
+                <label><input type="radio" name="s5" value="B"> Degli Inglesi</label>
+                <label><input type="radio" name="s5" value="C"> Dei Mongoli guidati da Gengis Khan</label>
+                <label><input type="radio" name="s5" value="D"> Dei Giapponesi</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Nonostante la Muraglia, i mongoli di Gengis Khan riuscirono a invadere la Cina e governarla fino alla riscossa della dinastia Ming.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">6. Quale evento politico fondamentale avvenne nel 1912?</p>
+            <div class="options">
+                <label><input type="radio" name="s6" value="A"> Cadde l'Impero e nacque la Repubblica Cinese</label>
+                <label><input type="radio" name="s6" value="B"> Fu costruita la prima parte della Muraglia</label>
+                <label><input type="radio" name="s6" value="C"> Fu firmato l'accordo di pace con i Mongoli</label>
+                <label><input type="radio" name="s6" value="D"> Fu ripristinata la dinastia Qing</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Una rivoluzione guidata da Sun Yat-sen mise fine a millenni di storia imperiale proclamando la Repubblica.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">7. Che cosa ha caratterizzato la storia cinese a partire dal 1925?</p>
+            <div class="options">
+                <label><input type="radio" name="s7" value="A"> Una pace ininterrotta</label>
+                <label><input type="radio" name="s7" value="B"> Una lunga guerra civile tra Nazionalisti e Comunisti</label>
+                <label><input type="radio" name="s7" value="C"> Il dominio assoluto della corona britannica</label>
+                <label><input type="radio" name="s7" value="D"> L'assenza di qualsiasi governo centrale</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> La Repubblica neonata fu presto dilaniata dallo scontro interno tra la fazione nazionalista e quella comunista.</div>
+        </div>
+
+        <div class="question-block" data-correct="D">
+            <p class="q-text">8. Come si concluse la guerra civile nel 1949?</p>
+            <div class="options">
+                <label><input type="radio" name="s8" value="A"> Con la restaurazione dell'Imperatore</label>
+                <label><input type="radio" name="s8" value="B"> Con la vittoria dei Nazionalisti</label>
+                <label><input type="radio" name="s8" value="C"> Con la divisione del Paese a metà sotto il controllo ONU</label>
+                <label><input type="radio" name="s8" value="D"> Con la vittoria dei Comunisti e la nascita della Repubblica Popolare Cinese</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: D.</strong> I comunisti di Mao Zedong trionfarono, instaurando l'odierna Repubblica Popolare, mentre i nazionalisti ripararono a Taiwan.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">9. Quale territorio, autonomo da molto tempo, passò sotto il controllo della Repubblica Popolare nel 1951?</p>
+            <div class="options">
+                <label><input type="radio" name="s9" value="A"> Il Tibet</label>
+                <label><input type="radio" name="s9" value="B"> La Manciuria</label>
+                <label><input type="radio" name="s9" value="C"> Hong Kong</label>
+                <label><input type="radio" name="s9" value="D"> La Mongolia Interna</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Il Tibet, che aveva una lunga tradizione di autonomia e si considerava indipendente dal 1911, fu assoggettato dal nuovo regime.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">10. Quale figura politica avviò le importanti riforme economiche alla fine degli anni '70?</p>
+            <div class="options">
+                <label><input type="radio" name="s10" value="A"> Sun Yat-sen</label>
+                <label><input type="radio" name="s10" value="B"> L'ultimo Imperatore Qing</label>
+                <label><input type="radio" name="s10" value="C"> Deng Xiaoping</label>
+                <label><input type="radio" name="s10" value="D"> Xi Jinping</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Dopo la morte di Mao, fu Deng Xiaoping ad aprire parzialmente l'economia portando il Paese verso il boom attuale.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">11. Nonostante le riforme economiche, cosa caratterizza ancora oggi l'assetto politico cinese?</p>
+            <div class="options">
+                <label><input type="radio" name="s11" value="A"> Un sistema pluripartitico aperto</label>
+                <label><input type="radio" name="s11" value="B"> Restrizioni alle libertà, censura e il potere saldo del Partito Comunista</label>
+                <label><input type="radio" name="s11" value="C"> Una monarchia costituzionale</label>
+                <label><input type="radio" name="s11" value="D"> La totale libertà di stampa</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> La modernizzazione economica non è stata accompagnata da quella politica; permane un regime monopartitico autoritario.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">12. Quale eredità culturale del passato spinge ancora oggi la popolazione cinese all'obbedienza governativa?</p>
+            <div class="options">
+                <label><input type="radio" name="s12" value="A"> La millenaria concezione imperiale della totale sottomissione al sovrano</label>
+                <label><input type="radio" name="s12" value="B"> La tradizione democratica delle origini</label>
+                <label><input type="radio" name="s12" value="C"> L'influenza delle costituzioni occidentali</label>
+                <label><input type="radio" name="s12" value="D"> La filosofia del libero mercato</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> L'abitudine a un potere centrale assoluto e indiscutibile si riflette oggi nella devozione verso il Presidente e le direttive del regime.</div>
+        </div>
+
+        <button class="submit-btn" onclick="checkAnswers('storia')">Invia Risposte</button>
+        <div class="result-display"></div>
+    </div>
+
+    <div id="popolazione" class="tab-content">
+        <h2>Popolazione e Città</h2>
+        
+        <div class="question-block" data-correct="A">
+            <p class="q-text">1. Qual è il dato demografico più noto a livello globale riguardo alla Cina?</p>
+            <div class="options">
+                <label><input type="radio" name="p1" value="A"> È il Paese più popoloso del mondo con circa 1,4 miliardi di abitanti</label>
+                <label><input type="radio" name="p1" value="B"> Ha la popolazione più giovane di tutta l'Asia</label>
+                <label><input type="radio" name="p1" value="C"> È il Paese con il minor numero di abitanti per chilometro quadrato</label>
+                <label><input type="radio" name="p1" value="D"> Ha una popolazione in rapidissima diminuzione da oltre un secolo</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> La Cina detiene da secoli il primato della nazione con il maggior numero di abitanti del pianeta.</div>
+        </div>
+
+        <div class="question-block" data-correct="D">
+            <p class="q-text">2. Quale importante spostamento di massa è avvenuto negli ultimi decenni?</p>
+            <div class="options">
+                <label><input type="radio" name="p2" value="A"> Dalle città costiere verso l'estero</label>
+                <label><input type="radio" name="p2" value="B"> Dai centri industriali verso le campagne per riscoprire l'agricoltura</label>
+                <label><input type="radio" name="p2" value="C"> Dal sud verso la regione siberiana</label>
+                <label><input type="radio" name="p2" value="D"> Dalle campagne alle città per trovare lavoro nelle industrie</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: D.</strong> Lo sviluppo industriale ha generato un massiccio esodo rurale, spostando milioni di persone verso le aree urbane.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">3. In passato il governo ha imposto la "politica del figlio unico". Qual era l'obiettivo?</p>
+            <div class="options">
+                <label><input type="radio" name="p3" value="A"> Aumentare il numero di nascite per ripopolare le campagne</label>
+                <label><input type="radio" name="p3" value="B"> Controllare e frenare la crescita demografica incontrollata</label>
+                <label><input type="radio" name="p3" value="C"> Incoraggiare l'immigrazione dall'estero</label>
+                <label><input type="radio" name="p3" value="D"> Abbassare l'età media della popolazione</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> Introdotta nel 1979 e abolita nel 2015, serviva a limitare severamente l'esplosione demografica del Paese.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">4. In che modo si comunicano i cinesi che parlano dialetti locali molto diversi tra loro?</p>
+            <div class="options">
+                <label><input type="radio" name="p4" value="A"> Usando l'inglese come lingua franca</label>
+                <label><input type="radio" name="p4" value="B"> Attraverso gesti convenzionali</label>
+                <label><input type="radio" name="p4" value="C"> Grazie alla lingua scritta basata su ideogrammi, comprensibile ovunque</label>
+                <label><input type="radio" name="p4" value="D"> È impossibile, non comunicano affatto</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> La scrittura ideografica è indipendente dalla pronuncia parlata, unificando culturalmente un Paese con mille dialetti.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">5. Dal punto di vista etnico, come si compone la popolazione cinese?</p>
+            <div class="options">
+                <label><input type="radio" name="p5" value="A"> Apparentemente compatta con l'etnia Han maggioritaria, ma con decine di minoranze importanti</label>
+                <label><input type="radio" name="p5" value="B"> Perfettamente divisa a metà tra Han e Uiguri</label>
+                <label><input type="radio" name="p5" value="C"> Costituita interamente da stranieri naturalizzati</label>
+                <label><input type="radio" name="p5" value="D"> Priva di una singola etnia che superi il 10% del totale</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Sebbene gli Han superino il 91%, il resto della popolazione è formato da minoranze che contano comunque oltre 100 milioni di persone.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">6. Dove sono localizzate principalmente le minoranze etniche (come quelle tibetane o uigure)?</p>
+            <div class="options">
+                <label><input type="radio" name="p6" value="A"> Esclusivamente nella capitale Pechino</label>
+                <label><input type="radio" name="p6" value="B"> Nelle città costiere più ricche</label>
+                <label><input type="radio" name="p6" value="C"> Nelle vaste province occidentali poco abitate</label>
+                <label><input type="radio" name="p6" value="D"> Lungo il bacino del Fiume Azzurro</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Le minoranze si trovano in regioni periferiche e isolate a ovest, come il Tibet o lo Xinjiang.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">7. Qual è la strategia del governo verso le province occidentali per placare le spinte autonomiste?</p>
+            <div class="options">
+                <label><input type="radio" name="p7" value="A"> Concedere loro l'indipendenza formale</label>
+                <label><input type="radio" name="p7" value="B"> Incoraggiare l'immigrazione di cittadini di etnia Han in quei territori</label>
+                <label><input type="radio" name="p7" value="C"> Sostituire la moneta locale</label>
+                <label><input type="radio" name="p7" value="D"> Costruire una nuova Muraglia interna</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> Per "diluire" l'identità locale e indebolire le proteste, Pechino favorisce lo spostamento dell'etnia maggioritaria in quelle aree.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">8. A quale importante rotta commerciale storica erano legate le antiche città di Luoyang e Xi'an?</p>
+            <div class="options">
+                <label><input type="radio" name="p8" value="A"> La Via della Seta</label>
+                <label><input type="radio" name="p8" value="B"> La Via delle Spezie</label>
+                <label><input type="radio" name="p8" value="C"> La Rotta Transiberiana</label>
+                <label><input type="radio" name="p8" value="D"> La rotta marittima per le Americhe</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Queste città dell'entroterra fungevano da terminali per la prima grande rete commerciale intercontinentale, la Via della Seta.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">9. Quale evento favorì lo sviluppo di grandi metropoli costiere come Shanghai e Hong Kong nell'Ottocento?</p>
+            <div class="options">
+                <label><input type="radio" name="p9" value="A"> La scoperta di giacimenti petroliferi</label>
+                <label><input type="radio" name="p9" value="B"> Una decisione autonoma dell'Imperatore</label>
+                <label><input type="radio" name="p9" value="C"> I "Trattati Ineguali" imposti dalle potenze europee per aprire i porti</label>
+                <label><input type="radio" name="p9" value="D"> L'esodo di massa causato da un terremoto a nord</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Gli europei costrinsero la Cina ad aprire i commerci marittimi, determinando la fortuna commerciale della costa.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">10. All'inizio del XXI secolo, quale era il principale problema dello sviluppo urbano cinese?</p>
+            <div class="options">
+                <label><input type="radio" name="p10" value="A"> Le città erano troppo piccole e prive di industrie</label>
+                <label><input type="radio" name="p10" value="B"> Uno sviluppo molto squilibrato: costa troppo popolata e ricca, interno arretrato</label>
+                <label><input type="radio" name="p10" value="C"> L'eccessivo inquinamento solo ed esclusivamente nelle zone rurali</label>
+                <label><input type="radio" name="p10" value="D"> L'assenza totale di infrastrutture in tutta la nazione</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> Il boom aveva arricchito la costa lasciando povero l'interno, spingendo poi il governo a pianificare nuove metropoli interne.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">11. Per ovviare agli squilibri territoriali, cosa ha fatto il governo negli ultimi anni?</p>
+            <div class="options">
+                <label><input type="radio" name="p11" value="A"> Ha favorito e finanziato fortemente la crescita di nuove città interne</label>
+                <label><input type="radio" name="p11" value="B"> Ha proibito agli abitanti della costa di viaggiare all'interno</label>
+                <label><input type="radio" name="p11" value="C"> Ha demolito gran parte dei centri urbani costieri</label>
+                <label><input type="radio" name="p11" value="D"> Ha chiuso tutte le fabbriche del Paese</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Investendo in infrastrutture, il governo ha guidato un boom demografico ed economico in poli interni come Chengdu e Wuhan.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">12. Perché viene consigliato di leggere con cautela i dati forniti dalle istituzioni cinesi?</p>
+            <div class="options">
+                <label><input type="radio" name="p12" value="A"> Perché sono compilati usando metodi medievali</label>
+                <label><input type="radio" name="p12" value="B"> A causa di errori matematici sistematici</label>
+                <label><input type="radio" name="p12" value="C"> Per via del ferreo controllo politico e della censura che filtra le notizie per evitare critiche</label>
+                <label><input type="radio" name="p12" value="D"> Perché il Paese non possiede un istituto di statistica</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Il regime altera o oscura alcune informazioni sensibili per non attirare le condanne internazionali, in particolare sui diritti umani.</div>
+        </div>
+
+        <button class="submit-btn" onclick="checkAnswers('popolazione')">Invia Risposte</button>
+        <div class="result-display"></div>
+    </div>
+
+    <div id="economia" class="tab-content">
+        <h2>Economia</h2>
+        
+        <div class="question-block" data-correct="B">
+            <p class="q-text">1. Qual è la situazione attuale della Cina nello scacchiere economico globale?</p>
+            <div class="options">
+                <label><input type="radio" name="e1" value="A"> È un'economia puramente agricola e arretrata</label>
+                <label><input type="radio" name="e1" value="B"> Sta rapidamente diventando la prima potenza economica, superando gli Stati Uniti in molti settori</label>
+                <label><input type="radio" name="e1" value="C"> È il Paese più povero del continente asiatico</label>
+                <label><input type="radio" name="e1" value="D"> La sua economia è basata esclusivamente sul turismo straniero</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> Con tassi di crescita continui e il primato industriale, la Cina contende la leadership economica mondiale.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">2. Quale dato mostra una debolezza nonostante la forza del PIL nazionale cinese?</p>
+            <div class="options">
+                <label><input type="radio" name="e2" value="A"> Il PIL pro capite, ancora molto basso a causa dei bassi redditi della popolazione rurale</label>
+                <label><input type="radio" name="e2" value="B"> La totale assenza di scuole di buon livello</label>
+                <label><input type="radio" name="e2" value="C"> L'incapacità di produrre beni tecnologici</label>
+                <label><input type="radio" name="e2" value="D"> Il crollo dell'industria pesante</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Sebbene la ricchezza complessiva sia immensa, divisa per 1,4 miliardi di abitanti evidenzia ancora la grande povertà delle zone interne.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">3. Come si posiziona l'agricoltura cinese a livello mondiale?</p>
+            <div class="options">
+                <label><input type="radio" name="e3" value="A"> Non produce nulla a causa della poca terra arabile</label>
+                <label><input type="radio" name="e3" value="B"> Importa tutto il cibo di cui ha bisogno per la popolazione</label>
+                <label><input type="radio" name="e3" value="C"> È al primo posto per la produzione di moltissimi prodotti agricoli (riso, frumento, ecc.)</label>
+                <label><input type="radio" name="e3" value="D"> Produce solo tè e tabacco per l'esportazione</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Ottimizzando il limitato territorio coltivabile (15%), il Paese riesce a guidare la produzione agricola mondiale.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">4. Da quale settore proviene la maggior parte del pesce consumato e prodotto in Cina?</p>
+            <div class="options">
+                <label><input type="radio" name="e4" value="A"> Dall'acquacoltura</label>
+                <label><input type="radio" name="e4" value="B"> Dalla pesca oceanica in acque internazionali</label>
+                <label><input type="radio" name="e4" value="C"> Esclusivamente dai fiumi himalayani</label>
+                <label><input type="radio" name="e4" value="D"> Dalla pesca nei laghi salati del deserto</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> L'acquacoltura (allevamento ittico) è estremamente sviluppata e garantisce il 70% della produzione ittica nazionale.</div>
+        </div>
+
+        <div class="question-block" data-correct="D">
+            <p class="q-text">5. Dal punto di vista industriale, come può essere definita la Cina oggi?</p>
+            <div class="options">
+                <label><input type="radio" name="e5" value="A"> Dipendente totalmente dalle tecnologie europee</label>
+                <label><input type="radio" name="e5" value="B"> Concentrata solo sulla produzione di abbigliamento di bassa qualità</label>
+                <label><input type="radio" name="e5" value="C"> Un Paese in fase di deindustrializzazione</label>
+                <label><input type="radio" name="e5" value="D"> La prima potenza industriale del mondo in quasi tutti i settori</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: D.</strong> La sua capacità produttiva spazia ormai dall'industria pesante a quella leggera ed elettronica, dominando i mercati mondiali.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">6. Qual è la situazione energetica della Cina in merito alle fonti fossili?</p>
+            <div class="options">
+                <label><input type="radio" name="e6" value="A"> Utilizza solo energia solare ed eolica al 100%</label>
+                <label><input type="radio" name="e6" value="B"> È la prima produttrice di carbone ma deve comunque importare moltissimo petrolio</label>
+                <label><input type="radio" name="e6" value="C"> Esporta tutto il proprio petrolio negli Stati Uniti</label>
+                <label><input type="radio" name="e6" value="D"> Non possiede alcuna riserva fossile sul suo territorio</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> La sua enorme industria si regge in gran parte sul carbone locale, ma richiede un'enorme quantità di greggio importato per funzionare.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">7. Che grave conseguenza comporta l'utilizzo massiccio di carbone nelle fabbriche cinesi?</p>
+            <div class="options">
+                <label><input type="radio" name="e7" value="A"> Un gravissimo inquinamento atmosferico in ampie regioni del Paese</label>
+                <label><input type="radio" name="e7" value="B"> Il prosciugamento del Fiume Giallo</label>
+                <label><input type="radio" name="e7" value="C"> La distruzione delle ferrovie a causa delle miniere sotterranee</label>
+                <label><input type="radio" name="e7" value="D"> Nessun problema in particolare</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> La combustione di questo fossile causa lo smog soffocante che affligge spesso le metropoli cinesi, soprattutto nel nord-est.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">8. Come viene divisa generalmente l'industria tra le diverse aree del Paese?</p>
+            <div class="options">
+                <label><input type="radio" name="e8" value="A"> L'industria pesante è a sud, l'agricoltura a nord</label>
+                <label><input type="radio" name="e8" value="B"> Tutto si concentra unicamente a Pechino</label>
+                <label><input type="radio" name="e8" value="C"> Industria pesante e meccanica nel nord-est, industria leggera ed elettronica nel centro-sud</label>
+                <label><input type="radio" name="e8" value="D"> Non esiste una divisione territoriale delle fabbriche</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> I bacini carboniferi hanno favorito il consolidamento della siderurgia a nord-est, mentre il sud si è specializzato nel manufatturiero leggero.</div>
+        </div>
+
+        <div class="question-block" data-correct="C">
+            <p class="q-text">9. Quale elemento fisico ha fatto da motore trainante per lo sviluppo del terziario e dell'economia interna?</p>
+            <div class="options">
+                <label><input type="radio" name="e9" value="A"> La distruzione dei vecchi palazzi imperiali</label>
+                <label><input type="radio" name="e9" value="B"> L'apertura dei confini tibetani ai turisti</label>
+                <label><input type="radio" name="e9" value="C"> L'immensa costruzione di infrastrutture come ferrovie, autostrade e reti elettriche</label>
+                <label><input type="radio" name="e9" value="D"> La pioggia monsonica che ha reso fertili nuovi territori</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: C.</strong> Lo Stato ha investito tantissimo nel collegare fisicamente e digitalmente la nazione, permettendo la circolazione di merci e servizi.</div>
+        </div>
+
+        <div class="question-block" data-correct="A">
+            <p class="q-text">10. Qual è l'attuale posizionamento cinese nel settore dell'informatica e di Internet?</p>
+            <div class="options">
+                <label><input type="radio" name="e10" value="A"> È l'unico Paese in grado di contendere la supremazia globale agli Stati Uniti con aziende proprie</label>
+                <label><input type="radio" name="e10" value="B"> Utilizza esclusivamente piattaforme occidentali come Google e Amazon</label>
+                <label><input type="radio" name="e10" value="C"> Ha proibito l'uso di Internet per bloccare le influenze straniere</label>
+                <label><input type="radio" name="e10" value="D"> Si limita a produrre cavi di rete senza avere aziende software di livello</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: A.</strong> Colossi tecnologici cinesi (come Baidu e Alibaba) dominano il mercato interno e competono su scala internazionale.</div>
+        </div>
+
+        <div class="question-block" data-correct="B">
+            <p class="q-text">11. A che cosa si deve, secondo un'ipotesi accreditata, la nascita di virus pericolosi in alcune aree cinesi (come il COVID-19)?</p>
+            <div class="options">
+                <label><input type="radio" name="e11" value="A"> Agli esperimenti nucleari del secolo scorso</label>
+                <label><input type="radio" name="e11" value="B"> Al contatto con animali selvatici nei mercati alimentari e alla loro vendita</label>
+                <label><input type="radio" name="e11" value="C"> Al clima glaciale delle vette himalayane</label>
+                <label><input type="radio" name="e11" value="D"> All'assenza totale di strutture ospedaliere in tutta la nazione</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: B.</strong> La promiscuità nei mercati umidi tra uomo e animali selvatici serbatoio di virus è stata indicata come origine probabile del salto di specie.</div>
+        </div>
+
+        <div class="question-block" data-correct="D">
+            <p class="q-text">12. Per quale motivo la struttura economica cinese ha limitato i danni rispetto ad altri Paesi durante l'emergenza pandemica?</p>
+            <div class="options">
+                <label><input type="radio" name="e12" value="A"> Perché il governo ha ignorato la malattia fin dall'inizio</label>
+                <label><input type="radio" name="e12" value="B"> Perché non ci sono stati contagi sul territorio nazionale</label>
+                <label><input type="radio" name="e12" value="C"> Perché il Paese ha un'economia che dipende unicamente dal turismo internazionale</label>
+                <label><input type="radio" name="e12" value="D"> Perché è basata su agricoltura e industria che consentono meglio il distanziamento, e meno sui servizi in crisi</label>
+            </div>
+            <div class="explanation"><strong>Risposta corretta: D.</strong> Essendo la "fabbrica del mondo", ha potuto riattivare i processi produttivi primari e secondari subendo colpi meno gravi rispetto ai Paesi turistici.</div>
+        </div>
+
+        <button class="submit-btn" onclick="checkAnswers('economia')">Invia Risposte</button>
+        <div class="result-display"></div>
+    </div>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            
+            tablinks = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+
+        function checkAnswers(sectionId) {
+            const section = document.getElementById(sectionId);
+            const questions = section.querySelectorAll('.question-block');
+            let score = 0;
+
+            questions.forEach((q) => {
+                const correctAns = q.getAttribute('data-correct');
+                const options = q.querySelectorAll('input[type="radio"]');
+                const explanation = q.querySelector('.explanation');
+                let answered = false;
+                let selectedVal = null;
+
+                options.forEach(opt => {
+                    if (opt.checked) {
+                        answered = true;
+                        selectedVal = opt.value;
+                    }
+                    opt.disabled = true; // Blocca le risposte dopo l'invio
+                });
+
+                explanation.style.display = 'block';
+
+                if (answered) {
+                    if (selectedVal === correctAns) {
+                        score++;
+                        q.style.borderLeft = '5px solid #28a745'; // Verde
+                    } else {
+                        q.style.borderLeft = '5px solid #dc3545'; // Rosso
+                    }
+                } else {
+                    q.style.borderLeft = '5px solid #ffc107'; // Giallo per non risposte
+                }
+            });
+
+            const resultDiv = section.querySelector('.result-display');
+            resultDiv.innerHTML = "Hai totalizzato " + score + " punti su 12.";
+        }
+    </script>
+</body>
+</html>
